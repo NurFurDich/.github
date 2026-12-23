@@ -6,6 +6,8 @@ Nur Für Dich is an open-source Windows app for IT apprentices. Open a course PD
 
 [Windows releases](https://github.com/Minerunner135/NurFurDich/releases) · [App source](https://github.com/Minerunner135/NurFurDich) · [Study guide](https://github.com/Minerunner135/NurFurDich/blob/main/docs/study-guide.md) · [Privacy](https://github.com/Minerunner135/NurFurDich/blob/main/PRIVACY.md)
 
+**[Mitmachen in 3 Minuten](https://github.com/NurFurDich/tutor-evals/issues/4)** · Lies einen kurzen Kursabschnitt und entscheide, welche von zwei KI-Antworten der Text tatsächlich belegt. Ein Satz auf Deutsch oder Englisch genügt.
+
 ## Which page should a tutor cite?
 
 Two editions of a handout give different addresses for the same printer. Both answers are on page 1. If a learner asks for a simpler explanation, the tutor should keep the chosen edition. If the learner switches editions, the citation needs to change too.
